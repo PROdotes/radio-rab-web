@@ -1,21 +1,125 @@
 {
-  "timestamp": "2026-12-11T04:21:00.000Z",
+  "timestamp": "2026-12-11T21:05:35.564Z",
   "source": "CIMIS Public Portal",
-  "count": 45,
+  "count": 47,
   "visits": [
     {
       "Luka": "Valbiska",
       "POMORSKI_OBJEKT": "KORNATI",
       "Zastava": "HRVATSKA",
-      "Dolazak": "11.12.2026 05:25",
+      "Dolazak": "11.12.2026 20:55",
+      "Odlazak": "11.12.2026 22:00",
+      "Status": "Došao"
+    },
+    {
+      "Luka": "Lopar",
+      "POMORSKI_OBJEKT": "LOŠINJ",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 19:40",
       "Odlazak": "-",
-      "Status": "U dolasku"
+      "Status": "Došao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "KORNATI",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 19:40",
+      "Odlazak": "11.12.2026 19:45",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "BOL",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 19:25",
+      "Odlazak": "-",
+      "Status": "Došao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "BOL",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 17:55",
+      "Odlazak": "11.12.2026 18:15",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "LOŠINJ",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 17:20",
+      "Odlazak": "11.12.2026 18:20",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Rab",
+      "POMORSKI_OBJEKT": "CVIJETA",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 16:50",
+      "Odlazak": "11.12.2026 16:55",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "BOL",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 16:25",
+      "Odlazak": "11.12.2026 16:45",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Lopar",
+      "POMORSKI_OBJEKT": "LOŠINJ",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 15:35",
+      "Odlazak": "11.12.2026 16:00",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "BOL",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 14:55",
+      "Odlazak": "11.12.2026 15:15",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "BOL",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 13:25",
+      "Odlazak": "11.12.2026 13:45",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Lopar",
+      "POMORSKI_OBJEKT": "BASKA",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 12:00",
+      "Odlazak": "11.12.2026 12:14",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "BOL",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 11:55",
+      "Odlazak": "11.12.2026 12:15",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Valbiska",
+      "POMORSKI_OBJEKT": "LOŠINJ",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 10:36",
+      "Odlazak": "11.12.2026 14:15",
+      "Status": "Otišao"
     },
     {
       "Luka": "Mišnjak",
       "POMORSKI_OBJEKT": "BARBAT",
       "Zastava": "HRVATSKA",
-      "Dolazak": "11.12.2026 00:14",
+      "Dolazak": "11.12.2026 10:25",
       "Odlazak": "-",
       "Status": "Došao"
     },
@@ -23,15 +127,103 @@
       "Luka": "Stinica",
       "POMORSKI_OBJEKT": "BARBAT",
       "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 23:45",
-      "Odlazak": "10.12.2026 23:59",
+      "Dolazak": "11.12.2026 10:00",
+      "Odlazak": "11.12.2026 10:10",
       "Status": "Otišao"
     },
     {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "KORNATI",
+      "Luka": "Mišnjak",
+      "POMORSKI_OBJEKT": "BARBAT",
       "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 22:55",
+      "Dolazak": "11.12.2026 09:30",
+      "Odlazak": "11.12.2026 09:50",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Lopar",
+      "POMORSKI_OBJEKT": "LOŠINJ",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 09:05",
+      "Odlazak": "11.12.2026 09:16",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Stinica",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 09:00",
+      "Odlazak": "11.12.2026 09:15",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Mišnjak",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 08:30",
+      "Odlazak": "11.12.2026 08:45",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Stinica",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 08:00",
+      "Odlazak": "11.12.2026 08:15",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Mišnjak",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 07:30",
+      "Odlazak": "11.12.2026 07:45",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Stinica",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 07:00",
+      "Odlazak": "11.12.2026 07:15",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Rab",
+      "POMORSKI_OBJEKT": "CVIJETA",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 06:50",
+      "Odlazak": "11.12.2026 06:55",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Mišnjak",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 06:30",
+      "Odlazak": "11.12.2026 06:45",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Stinica",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 06:00",
+      "Odlazak": "11.12.2026 06:15",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Mišnjak",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "11.12.2026 00:14",
+      "Odlazak": "11.12.2026 05:45",
+      "Status": "Otišao"
+    },
+    {
+      "Luka": "Stinica",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "10.12.2026 23:45",
       "Odlazak": "10.12.2026 23:59",
       "Status": "Otišao"
     },
@@ -48,14 +240,6 @@
       "POMORSKI_OBJEKT": "BARBAT",
       "Zastava": "HRVATSKA",
       "Dolazak": "10.12.2026 21:45",
-      "Odlazak": "10.12.2026 22:00",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "KORNATI",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 20:55",
       "Odlazak": "10.12.2026 22:00",
       "Status": "Otišao"
     },
@@ -80,16 +264,8 @@
       "POMORSKI_OBJEKT": "LOŠINJ",
       "Zastava": "HRVATSKA",
       "Dolazak": "10.12.2026 19:40",
-      "Odlazak": "-",
-      "Status": "Došao"
-    },
-    {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "BOL",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 19:25",
-      "Odlazak": "-",
-      "Status": "Došao"
+      "Odlazak": "11.12.2026 05:45",
+      "Status": "Otišao"
     },
     {
       "Luka": "Mišnjak",
@@ -116,14 +292,6 @@
       "Status": "Otišao"
     },
     {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "BOL",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 17:55",
-      "Odlazak": "10.12.2026 18:15",
-      "Status": "Otišao"
-    },
-    {
       "Luka": "Stinica",
       "POMORSKI_OBJEKT": "BARBAT",
       "Zastava": "HRVATSKA",
@@ -132,131 +300,11 @@
       "Status": "Otišao"
     },
     {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "LOŠINJ",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 17:20",
-      "Odlazak": "10.12.2026 18:20",
-      "Status": "Otišao"
-    },
-    {
       "Luka": "Rab",
       "POMORSKI_OBJEKT": "CVIJETA",
       "Zastava": "HRVATSKA",
       "Dolazak": "10.12.2026 16:50",
       "Odlazak": "10.12.2026 16:55",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Mišnjak",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 16:45",
-      "Odlazak": "10.12.2026 17:30",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "BOL",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 16:25",
-      "Odlazak": "10.12.2026 16:45",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Stinica",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 16:15",
-      "Odlazak": "10.12.2026 16:30",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Mišnjak",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 15:45",
-      "Odlazak": "10.12.2026 16:00",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Stinica",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 15:15",
-      "Odlazak": "10.12.2026 15:30",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "BOL",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 14:55",
-      "Odlazak": "10.12.2026 15:15",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Mišnjak",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 14:15",
-      "Odlazak": "10.12.2026 15:00",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Stinica",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 13:50",
-      "Odlazak": "10.12.2026 14:00",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Mišnjak",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 13:30",
-      "Odlazak": "10.12.2026 13:35",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "BOL",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 13:25",
-      "Odlazak": "10.12.2026 13:45",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Stinica",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 13:15",
-      "Odlazak": "10.12.2026 13:20",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Mišnjak",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 12:45",
-      "Odlazak": "10.12.2026 13:00",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Stinica",
-      "POMORSKI_OBJEKT": "BARBAT",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 12:15",
-      "Odlazak": "10.12.2026 12:30",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Valbiska",
-      "POMORSKI_OBJEKT": "BOL",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "10.12.2026 11:55",
-      "Odlazak": "10.12.2026 12:15",
       "Status": "Otišao"
     },
     {
@@ -324,44 +372,12 @@
       "Status": "U dolasku"
     },
     {
-      "Luka": "Lopar",
-      "POMORSKI_OBJEKT": "ALBATROS DVA",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "26.10.2026 22:49",
-      "Odlazak": "22.03.2027 12:15",
-      "Status": "Došao"
-    },
-    {
       "Luka": "Supetarska Draga - Vardaškolj (Rab)",
       "POMORSKI_OBJEKT": "MAČEK",
       "Zastava": "HRVATSKA",
       "Dolazak": "25.10.2026 09:17",
       "Odlazak": "-",
       "Status": "Došao"
-    },
-    {
-      "Luka": "Lopar",
-      "POMORSKI_OBJEKT": "SAGENA",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "12.10.2026 17:55",
-      "Odlazak": "-",
-      "Status": "Došao"
-    },
-    {
-      "Luka": "Rab",
-      "POMORSKI_OBJEKT": "VOJKA",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "04.10.2026 19:00",
-      "Odlazak": "01.06.2027 10:00",
-      "Status": "Došao"
-    },
-    {
-      "Luka": "Lopar",
-      "POMORSKI_OBJEKT": "GRGA",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "28.09.2026 19:00",
-      "Odlazak": "-",
-      "Status": "U dolasku"
     }
   ]
 }
