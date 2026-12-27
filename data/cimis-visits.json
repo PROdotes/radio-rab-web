@@ -1,15 +1,23 @@
 {
-  "timestamp": "2026-12-26T23:09:43.056Z",
+  "timestamp": "2026-12-27T02:31:23.599Z",
   "source": "CIMIS Public Portal",
   "count": 48,
   "visits": [
+    {
+      "Luka": "Mišnjak",
+      "POMORSKI_OBJEKT": "BARBAT",
+      "Zastava": "HRVATSKA",
+      "Dolazak": "27.12.2026 00:14",
+      "Odlazak": "-",
+      "Status": "Došao"
+    },
     {
       "Luka": "Stinica",
       "POMORSKI_OBJEKT": "BARBAT",
       "Zastava": "HRVATSKA",
       "Dolazak": "26.12.2026 23:45",
-      "Odlazak": "-",
-      "Status": "Došao"
+      "Odlazak": "26.12.2026 23:59",
+      "Status": "Otišao"
     },
     {
       "Luka": "Valbiska",
@@ -17,7 +25,7 @@
       "Zastava": "HRVATSKA",
       "Dolazak": "26.12.2026 22:55",
       "Odlazak": "26.12.2026 23:59",
-      "Status": "Došao"
+      "Status": "Otišao"
     },
     {
       "Luka": "Mišnjak",
@@ -257,14 +265,6 @@
       "Zastava": "HRVATSKA",
       "Dolazak": "26.12.2026 08:30",
       "Odlazak": "26.12.2026 08:45",
-      "Status": "Otišao"
-    },
-    {
-      "Luka": "Mišnjak",
-      "POMORSKI_OBJEKT": "ČETIRI ZVONIKA",
-      "Zastava": "HRVATSKA",
-      "Dolazak": "26.12.2026 07:30",
-      "Odlazak": "26.12.2026 07:45",
       "Status": "Otišao"
     },
     {
